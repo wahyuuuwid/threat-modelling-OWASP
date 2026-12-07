@@ -3,7 +3,7 @@
   "summary": {
     "title": "NusaMart_DFD_Level1_Level2_Diagram",
     "owner": "Evaluasi Studi Kasus NusaMart",
-    "description": "Model DFD hasil penyesuaian dari model awal NusaMart (Dokumen 2). Penandaan visual: proses/aktor & aliran berwarna biru (#1D4ED8) serta store bergaris tebal merupakan bagian yang ditambah/dimodifikasi. Penyesuaian utama: penambahan proses 5.0 Backup Job (menghindari flow store-ke-store), penambahan D3 Log Aplikasi & Audit (App Zone - Local File/Syslog), D5 Secret & Kredensial API (App Zone - Internal/Env), dan D4 Backup DB (Cloud Terpisah di sisi kanan TB3); perbaikan topologi TB2 di Level 2 agar memisahkan seluruh store D1 dari proses aplikasi; pemindahan Email Service ke sisi kanan TB3; penambahan ACK webhook di L1, alur login/response admin, reservasi stok, simpan referensi pembayaran; serta pelengkapan metadata protokol/enkripsi/jaringan publik pada seluruh aliran data.",
+    "description": "Berdasarkan Dokumen 2 studi kasus fiktif NusaMart. Fakta kasus dipisahkan dari inferensi proses logis. Kondisi belum diverifikasi bukan temuan kerentanan. Level 2 mendekomposisi proses 3.0 Checkout dan Pembayaran. Model diagram-only: no threats.",
     "id": "05f9c248-1dc9-4db4-a2d8-db0e1d5f065f"
   },
   "detail": {
